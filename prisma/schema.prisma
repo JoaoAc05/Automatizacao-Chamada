@@ -124,6 +124,7 @@ model Chamada {
   id_semestre      Int
   data_hora_inicio DateTime
   data_hora_final  DateTime?
+  status           Int       @default(0) // 0 - Ativa, 1 - Finalizada, 2 - Cancelada
 
   // Relacionamentos
   Professor        Usuario    @relation("ProfessorChamadas", fields: [id_professor], references: [id])
